@@ -1,0 +1,12 @@
+dp,name,tco3,eal_after,eal_reduction,benefit3,net3,bcr,ramp,p95_after,cvar95_after,cvar95_reduction
+DP2,"AD tiering, LAPS, gMSA, Credential Guard",13.5,11.852511,12.950284,35.492471,21.992471,2.629072,0.9,58.95761,178.002435,139.872192
+DP4,Immutable offline backups and tested recovery,8.0,19.6008,5.201995,14.357918,6.357918,1.79474,0.9,93.241432,260.912972,56.961654
+DP1,"Phishing-resistant MFA, conditional access, PIM for admins",12.0,17.601693,7.201102,19.300396,7.300396,1.608366,0.9,90.090725,263.088071,54.786556
+DP5,OT network monitoring and 24/7 managed SOC,28.0,10.13016,14.672635,40.730583,12.730583,1.454664,0.9,51.590171,155.169677,162.70495
+DP9,"Portal application security (object-level authorisation, testing, WAF)",6.6,22.421687,2.381108,6.526471,-0.073529,0.988859,0.9,117.400767,303.581764,14.292863
+DP8,Edge-device patch SLA and attack-surface management,5.0,23.637295,1.165501,3.146852,-1.853148,0.62937,0.9,122.482887,301.272975,16.601651
+DP10,Segregation of duties and integrity monitoring on settlement data,4.4,24.101019,0.701777,1.991124,-2.408876,0.452528,0.9,126.659456,316.676386,1.19824
+DP3,"OT segmentation and privileged vendor access (JIT, MFA, recording)",21.5,21.321844,3.480952,9.674615,-11.825385,0.449982,0.9,116.371955,273.926805,43.947822
+DP7,Meter key diversification and dual control for mass commands,15.0,23.953229,0.849566,2.317955,-12.682045,0.15453,0.9,123.874264,307.677777,10.196849
+DP6,"Authenticated, encrypted SCADA protocols (IEC 62351 gateways)",49.0,21.111347,3.691449,4.429738,-44.570262,0.090403,0.4,115.247593,268.604255,49.270371
+DP11,"Heating-plant hardening (credential rotation, workstation replacement)",9.4,24.674074,0.128721,0.361858,-9.038142,0.038496,0.9,127.704769,317.373685,0.500941

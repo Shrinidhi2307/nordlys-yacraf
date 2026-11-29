@@ -1,0 +1,25 @@
+step,name,comp,vuln,attack,skill,e,d,ttc_days,PoS_TA1,PoS_TA2,PoS_TA3,PoS_TA4,PoS_TA5
+AS-01,Spearphishing: credential harvest or malicious attachment to staff,C02 C03,V04,T1566,SC1,0.55,0.25,3,0.391875,0.391875,0.28875,0.37125,0.37125
+AS-02,Exploit unpatched internet-facing SSL VPN gateway,C09,V14,T1190,SC2,0.2,0.3,2,0.112,0.133,0.042,0.07,0.07
+AS-03,Valid accounts from infostealer logs or password spray,C02 C09,V04,T1078,SC1,0.25,0.3,5,0.16625,0.16625,0.1225,0.1575,0.1575
+AS-04,Credential dumping and Kerberoasting to reach Domain Admin,C01,V05,"T1003, T1558.003",SC2,0.6,0.45,10,0.264,0.3135,0.099,0.165,0.165
+AS-05,Locate and delete or encrypt backups,C08,V06,T1490,SC1,0.75,0.2,4,0.57,0.57,0.42,0.54,0.54
+AS-06,Mass-deploy ransomware to servers via GPO or PsExec,C05 C06 C07,V05,T1486,SC1,0.85,0.45,1,0.444125,0.444125,0.32725,0.42075,0.42075
+AS-07,Pivot from corporate IT to the OT DMZ jump host with admin credentials,C14,V01,"T1021, T0886",SC2,0.55,0.25,14,0.33,0.391875,0.12375,0.20625,0.20625
+AS-08,Reuse local administrator credentials to reach SCADA hosts and engineering workstations,C13 C14 C18,V02,"T0859, T1078.003",SC2,0.65,0.2,7,0.416,0.494,0.156,0.26,0.26
+AS-09,Hijack the vendor's trusted VPN session by compromising the vendor,C19,V03,T1199,SC4,0.35,0.15,45,0.02975,0.238,0.014875,0.02975,0.02975
+AS-10,Inject unauthorised IEC 104 commands to open breakers,C13 C15 C16,V07,T0855,SC5,0.8,0.1,5,0.036,0.648,0.144,0.216,0.0
+AS-11,Wipe SCADA/ADMS hosts and disable gateways to delay manual restoration,C13 C15 C16,V13,"T0809, T0813",SC5,0.7,0.15,3,0.02975,0.5355,0.119,0.1785,0.0
+AS-12,Gain HES administration through domain single sign-on,C10,V05,T1078.002,SC2,0.45,0.25,14,0.27,0.320625,0.10125,0.16875,0.16875
+AS-13,Issue mass remote-disconnect commands with the fleet-wide key,C10 C11 C12,V08,T0855,SC5,0.7,0.1,2,0.0315,0.567,0.126,0.189,0.0
+AS-14,Compromise the vendor firmware build or signing key,C20,V11,T1195.002,SC4,0.12,0.1,90,0.0108,0.0864,0.0054,0.0108,0.0108
+AS-15,Push malicious firmware to the meter fleet through the update server,C10 C11 C20,V11,"T1195.002, T0857",SC4,0.6,0.2,14,0.048,0.384,0.024,0.048,0.048
+AS-16,Alter register values or tariffs with privileged analyst access,C05 C06,V15,T1565.001,SC7,0.8,0.35,20,0.0,0.156,0.0,0.52,0.0
+AS-17,Remove or alter audit records to avoid detection,C05 C06,V13 V15,T1070,SC7,0.6,0.3,10,0.0,0.126,0.0,0.42,0.0
+AS-18,Enumerate customer records via broken object-level authorisation in the portal API,C04,V09,T1190 (OWASP API1),SC3,0.25,0.5,10,0.0625,0.1125,0.0625,0.0875,0.1125
+AS-19,Abuse permissive app consent or stolen tokens to read cloud storage,C01 C04,V10,T1528,SC3,0.2,0.4,14,0.06,0.108,0.06,0.084,0.108
+AS-20,Bulk-exfiltrate customer data from portal and cloud storage,C04 C05,V13,"T1567, T1530",SC3,0.7,0.55,7,0.1575,0.2835,0.1575,0.2205,0.2835
+AS-21,Exfiltrate billing/CIS data before encryption (double extortion),C05,V13,T1567,SC1,0.7,0.5,5,0.3325,0.3325,0.245,0.315,0.315
+AS-22,Reuse leaked shared vendor VPN credentials,C19,V03,T1078,SC1,0.3,0.15,14,0.24225,0.24225,0.1785,0.2295,0.2295
+AS-23,Reach the heating-plant engineering workstation from the vendor session,C17 C18,V01 V12,T0886,SC2,0.6,0.15,10,0.408,0.4845,0.153,0.255,0.255
+AS-24,"Modify PLC setpoints, stop boilers and suppress alarms",C17,V12,"T0836, T0831",SC6,0.7,0.2,7,0.0112,0.448,0.168,0.224,0.0
